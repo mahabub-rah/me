@@ -126,7 +126,10 @@
           '<div class="card-body">' +
             '<h3 class="card-title">' + title + '</h3>' +
             (meta ? '<div class="card-meta">(' + esc(meta) + ')</div>' : '') +
-            '<div class="card-desc">' + esc(p.description) + '</div>' +
+            (p.problem
+              ? '<div class="card-desc"><p><strong>Problem:</strong> ' + esc(p.problem) + '</p>' +
+                '<p><strong>Solution:</strong> ' + esc(p.solution) + '</p></div>'
+              : '<div class="card-desc">' + esc(p.description) + '</div>') +
             '<div class="card-tags">' + (p.tags || []).map(function(t){ return '<span>' + esc(t) + '</span>'; }).join('') + '</div>' +
             (p.links && p.links.length
               ? '<div class="card-links">' + p.links.map(function(l){
@@ -313,11 +316,12 @@
       return;
     }
     var io = new IntersectionObserver(function(entries){
+      var cardCount = 0; // stagger only the cards that appear together
       entries.forEach(function(entry){
         if(!entry.isIntersecting){ return; }
         var el = entry.target;
         var delay = el.classList.contains('card')
-          ? Array.prototype.indexOf.call(el.parentNode.children, el) * 80
+          ? cardCount++ * 80
           : 0;
         setTimeout(function(){ el.classList.add('in'); }, reduced ? 0 : delay);
         io.unobserve(el);

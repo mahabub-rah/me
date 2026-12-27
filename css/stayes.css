@@ -438,6 +438,8 @@
     margin-bottom:12px;
   }
   .card-desc{ font-size:.92rem; color:var(--muted); line-height:1.6; margin-bottom:14px; }
+  .card-desc p + p{ margin-top:8px; }
+  .card-desc strong{ color:var(--ink); font-weight:600; }
   .card-tags{ display:flex; flex-wrap:wrap; gap:6px; }
   .card-tags span{
     font-family:'IBM Plex Mono', monospace; font-size:10.5px;

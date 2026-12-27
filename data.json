@@ -1,12 +1,12 @@
 {
   "site": {
-    "title": "Mahabub Rahman — Data Analyst",
-    "description": "Mahabub Rahman is a data analyst in Dhaka, Bangladesh, working with SQL, Python and Power BI to build dashboards, reports and data pipelines.",
-    "ogTitle": "Mahabub Rahman — Data Analyst",
+    "title": "Mahabubur Rahman — Data Analyst",
+    "description": "Mahabubur Rahman is a data analyst in Dhaka, Bangladesh, working with SQL, Python and Power BI to build dashboards, reports and data pipelines.",
+    "ogTitle": "Mahabubur Rahman — Data Analyst",
     "ogDescription": "SQL analysis, Power BI dashboards and Python data pipelines."
   },
 
-  "name": "Mahabub Rahman",
+  "name": "Mahabubur Rahman",
   "shortName": "Mahabub",
   "logo": "Mahabub.",
 
@@ -33,11 +33,59 @@
     { "id": "automation", "label": "Automation" },
     { "id": "research", "label": "Research" },
     { "id": "analytics", "label": "Analytics" },
-    { "id": "platforms", "label": "Platforms" }
+    { "id": "platforms", "label": "Platforms" },
+    { "id": "business", "label": "Business Solution" }
   ],
 
-  "_projectsHelp": "link = optional URL (leave \"\" for none). category = one of the ids above. image = optional screenshot path, e.g. images/projects/bd-datahub.png (shown instead of the icon). icon = bars | network | document | database | gauge | cloud-rain | brain-circuit | smartphone | badge-check | chart-no-axes-combined | file-spreadsheet. color = sage | dusk.",
+  "_projectsHelp": "problem + solution = use both instead of description to show a Problem / Solution card. link = optional URL (leave \"\" for none). category = one of the ids above. image = optional screenshot path, e.g. images/projects/bd-datahub.png (shown instead of the icon). icon = bars | network | document | database | gauge | cloud-rain | brain-circuit | smartphone | badge-check | chart-no-axes-combined | file-spreadsheet. color = sage | dusk.",
   "projects": [
+    {
+      "title": "Complaint Manager",
+      "category": "business",
+      "problem": "Customer complaints were passing their deadlines, and nobody could easily see which team was causing the delay.",
+      "solution": "A dashboard that measures each team's overdue hours, resolution time and first response time, and shows which customers need attention first.",
+      "tags": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Dashboard",
+        "AI Summaries"
+      ],
+      "icon": "gauge",
+      "color": "sage"
+    },
+    {
+      "title": "Hourly Orders & Sales Dashboard",
+      "category": "business",
+      "problem": "Teams need to know during the day whether orders are on track, and why sales went up or down.",
+      "solution": "A dashboard that compares today's hourly orders with a forecast, yesterday and the 7-day median, and breaks sales down by category, discount, promo code and customer type.",
+      "tags": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Forecasting",
+        "Pandas",
+        "Dashboard"
+      ],
+      "icon": "chart-no-axes-combined",
+      "color": "sage"
+    },
+    {
+      "title": "420 Extended: SQL Workbench & AI Assistant",
+      "category": "business",
+      "problem": "We were getting many report requests, and writing SQL for each one took a lot of time, especially when the workload was high.",
+      "solution": "An automated workflow: Google Form → Telegram → 420 Extended → SQL. AI finds the closest verified query and updates details such as dates and IDs. If none fits, it writes a new query and marks it as not verified.",
+      "tags": [
+        "Python",
+        "FastAPI",
+        "MySQL",
+        "Gemini API",
+        "Telegram Automation",
+        "Text-to-SQL"
+      ],
+      "icon": "brain-circuit",
+      "color": "dusk"
+    },
     {
       "title": "Bangladesh Crime Data",
       "category": "pipelines",
@@ -181,31 +229,30 @@
         "points": [
           "Write and optimize SQL queries that extract and prepare data for analysis and reporting.",
           "Analyse customer behaviour and conversion using Google Analytics 4, Google Tag Manager and Hotjar.",
-          "Build dashboards, including views for complaint handling and halted orders, and automate reports with Google Apps Script.",
-          "Built an image search service, where adding a second vision model cut wrong top matches from 5.3% to 1.0% in testing."
+          "Build dashboards, including views for complaint handling and halted orders, and automate reports with Google Apps Script."
         ],
         "problemsHeading": "Business Solution",
         "problems": [
           {
             "title": "Late customer complaint resolution",
-            "problem": "Complaints were passing their deadlines, and it was hard to see which team was causing the delay.",
-            "solution": "Measured each team's overdue hours, resolution time and first response time, and ranked open complaints by how long they had waited.",
-            "dashboard": "Complaint Manager: team performance, overdue issues and AI-written Bangla summaries",
-            "impact": "Managers can see where delays come from and which customers need attention first."
+            "problem": "Customer complaints were passing their deadlines. Several teams handle complaints, so it was hard to see which one was causing the delay, which customers had waited longest, and who had not received a first reply yet.",
+            "solution": "Set a deadline for each team and measured overdue hours, resolution time and first response time against it. Open complaints are ranked by how long they have waited, with filters for team, status and priority. AI writes a short Bangla summary of each complaint with a suggested next step.",
+            "dashboard": "Complaint Manager: each team's share of the delay, overdue complaints, customer and order details, and a full comment timeline",
+            "impact": "Managers can see where delays come from, and support staff know which customer to help first without reading the full history."
           },
           {
             "title": "Orders stuck on hold",
-            "problem": "Orders were halted for many different reasons, with no simple way to see which reasons were increasing.",
-            "solution": "Grouped halted orders by reason, with daily and hourly counts for any date range.",
-            "dashboard": "Order Halt Reasons: counts and trends by reason",
-            "impact": "Operations can see the most common causes and spot a rising one early."
+            "problem": "Orders were put on hold for many reasons, such as pending payment, change requests or waiting for customer confirmation. There was no simple way to see which reasons were most common or increasing.",
+            "solution": "Wrote SQL rules to count holds consistently by reason. Pending payments are counted only when the hold lasted more than 15 minutes, so quick payments don't inflate the numbers. Results can be viewed by day or hour for a chosen date range.",
+            "dashboard": "Order Halt Reasons: totals by reason, trends over time, and separate views for order information and customer care calls",
+            "impact": "Operations can see what is holding orders back, spot a rising reason early and decide what to fix first."
           },
           {
             "title": "Finding a product without knowing its name",
-            "problem": "Text search does not help a shopper who only has a photo of the product.",
-            "solution": "Built an image search service with CLIP, DINOv2, OCR and FAISS. It runs on a standard CPU and needs no paid API.",
-            "dashboard": "Search Log: image searches and the time each step takes",
-            "impact": "Adding DINOv2 cut wrong top matches from 5.3% to 1.0% in testing."
+            "problem": "Text search only works when shoppers know what to type. Someone with just a photo of a book or product had no easy way to find it in the catalogue.",
+            "solution": "Built an image search service that compares a photo with the product catalogue. One AI model recognises the type of item, a second finds the exact product, and OCR reads any text in the photo. New products are added to the search automatically, and it runs on a standard CPU with no paid API.",
+            "dashboard": "Search Log: every image search and the time each step takes, used to find slow steps",
+            "impact": "Adding the second model cut wrong top matches from 5.3% to 1.0% in testing."
           }
         ],
         "tags": [
@@ -224,10 +271,11 @@
   "about": {
     "heading": "About Me",
     "photo": "images/profile.png",
-    "photoAlt": "Portrait of Mahabub",
+    "photoAlt": "Portrait of Mahabubur Rahman",
     "paragraphs": [
       "I'm a data analyst at Rokomari.com in Dhaka, working across <strong>SQL</strong>, <strong>dashboards and reporting</strong>, and <strong>Python automation</strong>. My work starts with a business question, such as why complaints run late or why orders get stuck, and ends with something a team can use every day.",
       "Outside work, I build public data projects about Bangladesh. I turned years of police PDF reports into a clean dataset and live dashboard, and created a searchable catalogue of 330+ public datasets.",
+      "I hold a <strong>BSc in Physics</strong> from SUST and am completing an <strong>MSc in Data Science and Analytics</strong> at East West University.",
       "What I bring to a team: I check the data before I trust it, automate the repetitive parts, and explain the numbers clearly to people who don't write SQL. I'm <strong>open to Data Analyst and Data Engineer roles</strong>."
     ]
   },
@@ -287,5 +335,5 @@
     ]
   },
 
-  "footer": "© 2026 Mahabub Rahman · All rights reserved"
+  "footer": "© 2026 Mahabubur Rahman · All rights reserved"
 }
