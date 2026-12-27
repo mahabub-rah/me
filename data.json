@@ -53,6 +53,8 @@
         "Dashboard",
         "AI Summaries"
       ],
+      "image": "images/projects/complaint-manager.webp",
+      "imageAlt": "Illustration with sample data: overdue hours by team",
       "icon": "gauge",
       "color": "sage"
     },
@@ -71,6 +73,8 @@
         "Pandas",
         "Dashboard"
       ],
+      "image": "images/projects/hourly-orders.webp",
+      "imageAlt": "Illustration with sample data: hourly orders against a forecast and yesterday",
       "icon": "chart-no-axes-combined",
       "color": "sage"
     },
@@ -89,6 +93,8 @@
         "Telegram Automation",
         "Text-to-SQL"
       ],
+      "image": "images/projects/420-extended.webp",
+      "imageAlt": "Illustration with sample data: a report request matched to a verified SQL query",
       "icon": "brain-circuit",
       "color": "dusk"
     },
@@ -99,6 +105,8 @@
       "year": 2026,
       "description": "Bangladesh Police publishes its crime statistics as monthly PDF reports, which are hard to analyse. I built a Python pipeline that finds new reports, extracts their tables with the Gemini API and loads them into MySQL. The result is a clean dataset of 1,500+ monthly records by police unit, from 2019 onward.",
       "tags": ["Python", "MySQL", "ETL", "Selenium", "PDF Extraction", "Gemini API"],
+      "image": "images/projects/bangladesh-crime-data.webp",
+      "imageAlt": "Report on Bangladesh crime statistics for 2025, with a division map, monthly totals and crime types",
       "icon": "database",
       "color": "dusk",
       "link": "https://github.com/mahabub-rah/Bangladesh-Crime-Data"
@@ -110,6 +118,8 @@
       "year": 2026,
       "description": "A public dashboard on top of the crime dataset. Users can filter by date, crime category and police unit, compare divisions on a map, follow trends over time and download the filtered data as CSV.",
       "tags": ["Dashboard", "Data Visualization", "Chart.js", "Leaflet Maps", "KPI Cards"],
+      "image": "images/projects/crime-dashboard.webp",
+      "imageAlt": "Crime dashboard with total cases, a division map and a yearly trend chart",
       "icon": "gauge",
       "color": "sage",
       "link": "https://mahabub-rah.github.io/Bangladesh-Crime-Data/"
@@ -121,6 +131,8 @@
       "year": 2026,
       "description": "Public data about Bangladesh is scattered across many ministry and agency websites. BD DataHub is a searchable catalogue of 330+ datasets from 96 publishers and 4,400+ research papers, with each dataset linked to its original source.",
       "tags": ["Python", "FastAPI", "SQLite", "Full-Text Search", "Metadata", "Open Data"],
+      "image": "images/projects/bd-datahub.webp",
+      "imageAlt": "BD DataHub home page with dataset search",
       "icon": "database",
       "color": "sage",
       "link": "https://bd-datahub.onrender.com/"
@@ -132,6 +144,8 @@
       "year": 2026,
       "description": "Helps people in Bangladesh decide whether to stay or go abroad. Users pick a path (government job, corporate job, PhD or Master's) and get matching openings on WhatsApp. A daily Python pipeline collects listings from job boards and scholarship sites, removes closed or ineligible ones and matches the rest to each person's choices.",
       "tags": ["Python", "Web Scraping", "Data Matching", "WhatsApp Automation", "Vercel", "Redis"],
+      "image": "images/projects/confusion.webp",
+      "imageAlt": "Confusion home page: Stay, or go?",
       "icon": "network",
       "color": "dusk",
       "link": "https://confusion-iota.vercel.app"
@@ -143,6 +157,8 @@
       "year": 2026,
       "description": "An interactive Power BI dashboard showing which products, categories, regions and cities bring in the most profit, and how buying patterns differ by customer gender. KPI cards track total profit, quantity sold and purchase cost.",
       "tags": ["Power BI", "DAX", "Data Modeling", "KPI Tracking", "Sales Analysis"],
+      "image": "images/projects/sales-dashboard.webp",
+      "imageAlt": "Power BI sales dashboard with profit by product, region, city and category",
       "icon": "chart-no-axes-combined",
       "color": "sage",
       "link": "https://github.com/mahabub-rah/Fundamental-Power-Bi-Projects"
@@ -154,6 +170,8 @@
       "year": 2026,
       "description": "Answered 25 questions about a public dataset of 8,800 Netflix titles, including which countries and genres lead the catalogue, how releases changed over time and how long titles take to reach the platform. Uses aggregations, CTEs and window functions.",
       "tags": ["SQL", "MySQL", "CTEs", "Window Functions", "Business Questions"],
+      "image": "images/projects/netflix-sql.webp",
+      "imageAlt": "Rows from the Netflix titles dataset used in the analysis",
       "icon": "database",
       "color": "dusk",
       "link": "https://github.com/mahabub-rah/Fundamental-SQL-Project"
@@ -165,6 +183,8 @@
       "year": 2026,
       "description": "Star ratings alone don't tell a shopper whether a listing can be trusted. This tool takes a Daraz product link, collects its reviews, and combines review sentiment, rating and review volume into a trust score from 0 to 100.",
       "tags": ["Python", "FastAPI", "Web Scraping", "Sentiment Analysis", "E-commerce"],
+      "image": "images/projects/daraz-trust-meter.webp",
+      "imageAlt": "Daraz Product Trust Meter showing a 79% trust score for a product",
       "icon": "badge-check",
       "color": "sage",
       "link": "https://github.com/mahabub-rah/Daraz-Product-Trust-Meter"
@@ -176,6 +196,8 @@
       "year": 2025,
       "description": "A prototype assistant that answers plain-language questions about Samsung phones. It scrapes specifications into PostgreSQL, retrieves the relevant phones for each question, then writes a review or comparison from that data.",
       "tags": ["Python", "PostgreSQL", "FastAPI", "RAG", "Web Scraping"],
+      "image": "images/projects/samsung-advisor.webp",
+      "imageAlt": "Flow diagram of how the Samsung Phone Advisor answers a question",
       "icon": "smartphone",
       "color": "dusk",
       "link": "https://github.com/mahabub-rah/Samsung-Phone-Advisor"
@@ -187,6 +209,8 @@
       "year": 2025,
       "description": "A research project on how crime differs between metropolitan and range police units in Bangladesh, and how it changed around major disruptions. Uses monthly panel data, difference-in-differences, statistical tests and time-series forecasting.",
       "tags": ["Panel Data", "Difference-in-Differences", "Statistical Testing", "Forecasting"],
+      "image": "images/projects/crime-research.webp",
+      "imageAlt": "Line chart of monthly cases in range and metropolitan police units, 2019 to 2026",
       "icon": "chart-no-axes-combined",
       "color": "dusk",
       "links": [
@@ -210,6 +234,8 @@
       "year": 2025,
       "description": "Practice projects in data exploration, feature preparation and modelling: exploring 2,512 bank transactions for unusual login patterns, preparing features from public datasets, and tuning a decision tree on the Iris dataset, served through a small Flask app.",
       "tags": ["Python", "Pandas", "scikit-learn", "EDA", "Flask"],
+      "image": "images/projects/ml-eda.webp",
+      "imageAlt": "Bar chart of login attempts by banking channel",
       "icon": "brain-circuit",
       "color": "sage",
       "link": "https://github.com/mahabub-rah/Fundamental-ML-Project",

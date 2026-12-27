@@ -1,15 +1,17 @@
 :root{
-    --bg:#fffefd;
+    /* --sage / --dusk are the names data.json uses for the main and second accent */
+    --bg:#FFFFFF;
     --card:#FFFFFF;
-    --ink:#38352E;
-    --muted:#6F695D;
-    --sage:#7E9A80;
-    --sage-ink:#4F6E52;   /* sage for text: passes WCAG AA */
-    --sage-dim: rgba(126,154,128,0.18);
-    --dusk:#8FA6BC;
-    --dusk-ink:#4D6680;
-    --dusk-dim: rgba(143,166,188,0.2);
-    --line: rgba(56,53,46,0.10);
+    --ink:#1D211F;
+    --muted:#5C625E;
+    --sage:#1F7A54;     /* bottle green */
+    --sage-ink:#17603F;   /* darker green for text: passes WCAG AA */
+    --sage-dim:#EEF2F0;
+    --dusk:#A86A12;     /* ochre */
+    --dusk-ink:#855109;
+    --dusk-dim:#F5F3EE;
+    --tag:#F0F2F1;      /* neutral fill for tags and quiet panels */
+    --line: rgba(29,33,31,0.13);
     --ease: cubic-bezier(.16,.8,.24,1);
     --measure: 780px;   /* one reading width for all text blocks */
     --page: 1280px;     /* widest the content gets */
@@ -27,7 +29,7 @@
     overflow-x:clip;
   }
 
-  ::selection{ background:var(--sage-dim); color:var(--ink); }
+  ::selection{ background:#CFE3D8; color:var(--ink); }
   .mono{ font-family:'IBM Plex Mono', monospace; }
   a{ color:inherit; }
 
@@ -49,11 +51,11 @@
   /* ---------- scroll progress ---------- */
   #trace-wrap{
     position:fixed; top:0; left:0; width:100%; height:3px;
-    z-index:1000; background:rgba(56,53,46,0.06);
+    z-index:1000; background:rgba(29,33,31,0.06);
   }
   #trace-fill{
     height:100%; width:0%;
-    background:linear-gradient(90deg, var(--dusk), var(--sage));
+    background:var(--sage);
     transition:width .08s linear;
   }
 
@@ -63,7 +65,7 @@
     z-index:100;
     display:flex; align-items:center; justify-content:space-between;
     padding:20px calc(max(0px, (100% - var(--page)) / 2) + var(--gutter));
-    background:rgba(255, 255, 254, 0.75);
+    background:rgba(255,255,255,0.75);
     backdrop-filter:blur(10px);
   }
   .nav-mark{
@@ -119,14 +121,14 @@
   /* keep the hand-off from hero to the next section tight */
   #hero + section{ padding-top:clamp(32px, 5vh, 52px); }
 
-  /* hero background — faint graph-paper grid + soft colour glows, full-bleed */
+  /* hero background — faint dot grid + a barely-there neutral shade, full-bleed */
   #hero::before,
   #hero::after{
     content:""; position:absolute; z-index:-1; pointer-events:none;
     top:0; bottom:0; left:calc(50% - 50vw); width:100vw;
   }
   #hero::before{
-    background-image:radial-gradient(circle, rgba(56,53,46,0.16) 1px, transparent 1.6px);
+    background-image:radial-gradient(circle, rgba(29,33,31,0.16) 1px, transparent 1.6px);
     background-size:24px 24px;
     background-position:center top;
     -webkit-mask-image:radial-gradient(ellipse 60% 70% at 50% 42%, #000 0%, rgba(0,0,0,.55) 45%, transparent 80%);
@@ -134,8 +136,8 @@
   }
   #hero::after{
     background:
-      radial-gradient(36% 44% at 22% 30%, rgba(126,154,128,0.26), transparent 70%),
-      radial-gradient(32% 42% at 80% 58%, rgba(143,166,188,0.28), transparent 70%);
+      radial-gradient(36% 44% at 22% 30%, rgba(29,33,31,0.022), transparent 70%),
+      radial-gradient(32% 42% at 80% 58%, rgba(29,33,31,0.02), transparent 70%);
     -webkit-mask-image:linear-gradient(#000 70%, transparent);
             mask-image:linear-gradient(#000 70%, transparent);
     animation:glowDrift 18s ease-in-out infinite alternate;
@@ -148,11 +150,11 @@
   .hero-badge{
     display:inline-flex; align-items:center; gap:9px;
     padding:6px 14px 6px 11px; margin-bottom:18px;
-    border:1px solid rgba(126,154,128,.35); border-radius:999px;
+    border:1px solid rgba(31,122,84,.35); border-radius:999px;
     background:rgba(255,255,255,.7);
     backdrop-filter:blur(6px);
     font-size:11.5px; letter-spacing:.06em; color:var(--sage-ink);
-    box-shadow:0 6px 18px -12px rgba(79,110,82,.45);
+    box-shadow:0 6px 18px -12px rgba(31,122,84,.45);
     opacity:0;
     animation:fadeUp .7s var(--ease) 0s forwards;
   }
@@ -251,9 +253,9 @@
     text-decoration:none;
     transition:background .25s var(--ease), color .25s, border-color .25s, transform .25s var(--ease);
   }
-  .btn-primary{ background:var(--ink); color:var(--bg); border:1px solid var(--ink); box-shadow:0 10px 24px -14px rgba(56,53,46,.7); }
+  .btn-primary{ background:var(--ink); color:var(--bg); border:1px solid var(--ink); box-shadow:0 10px 24px -14px rgba(29,33,31,.7); }
   .btn-primary:hover{ background:var(--sage-ink); border-color:var(--sage-ink); transform:translateY(-1px); }
-  .btn-ghost{ background:rgba(255,255,255,.6); color:var(--ink); border:1px solid rgba(56,53,46,.22); }
+  .btn-ghost{ background:rgba(255,255,255,.6); color:var(--ink); border:1px solid rgba(29,33,31,.22); }
   .btn-ghost:hover{ border-color:var(--sage-ink); color:var(--sage-ink); }
 
   @keyframes fadeUp{ from{opacity:0; transform:translateY(14px);} to{opacity:1; transform:translateY(0);} }
@@ -268,8 +270,8 @@
     backdrop-filter:blur(8px);
     box-shadow:
       0 1px 0 rgba(255,255,255,.9) inset,
-      0 30px 60px -36px rgba(56,53,46,.35),
-      0 12px 24px -18px rgba(79,110,82,.25);
+      0 30px 60px -36px rgba(29,33,31,.35),
+      0 12px 24px -18px rgba(31,122,84,.25);
     overflow:hidden;
     text-align:left;
     opacity:0;
@@ -280,12 +282,12 @@
     padding:10px 14px;
     border-bottom:1px solid var(--line);
     font-size:11px; color:var(--muted); letter-spacing:.04em;
-    background:rgba(250,249,246,.8);
+    background:rgba(247,248,247,.8);
   }
   .panel-dots{ display:flex; gap:6px; }
-  .panel-dots i{ width:9px; height:9px; border-radius:50%; background:rgba(56,53,46,.12); }
-  .panel-dots i:nth-child(1){ background:rgba(143,166,188,.55); }
-  .panel-dots i:nth-child(2){ background:rgba(126,154,128,.4); }
+  .panel-dots i{ width:9px; height:9px; border-radius:50%; background:rgba(29,33,31,.12); }
+  .panel-dots i:nth-child(1){ background:rgba(168,106,18,.55); }
+  .panel-dots i:nth-child(2){ background:rgba(31,122,84,.4); }
   .panel-file{ flex:1; }
   .panel-live{
     display:inline-flex; align-items:center; gap:6px;
@@ -350,7 +352,7 @@
     border-top:1px dashed var(--line);
     font-family:'IBM Plex Mono', monospace;
     font-size:12.5px; color:var(--muted);
-    background:rgba(126,154,128,.06);
+    background:rgba(31,122,84,.06);
   }
   .hero-readout .prompt{ color:var(--sage-ink); font-weight:600; }
 
@@ -417,7 +419,7 @@
     transition:opacity .35s var(--ease), transform .5s var(--ease), box-shadow .3s;
   }
   /* cards aren't links yet, so hover stays quiet instead of "lifting" like a button */
-  .card:hover{ border-color:rgba(56,53,46,0.18); }
+  .card:hover{ border-color:rgba(29,33,31,0.26); }
   .card.hide{ display:none; }
   .card-art{
     aspect-ratio:16/9;
@@ -446,7 +448,7 @@
   .card-tags span{
     font-family:'IBM Plex Mono', monospace; font-size:10.5px;
     padding:4px 9px; border-radius:20px;
-    background:var(--sage-dim); color:var(--sage-ink);
+    background:var(--tag); color:var(--ink);
   }
 
   /* ================= EXPERIENCE ================= */
@@ -475,8 +477,8 @@
   .job-tabs{ display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
   .job-tab{ font-size:11.5px; min-height:32px; padding:5px 14px; }
   .problem-card{
-    border:1px solid var(--line); border-left:3px solid var(--sage);
-    border-radius:10px; padding:0 14px; background:var(--sage-dim);
+    border:1px solid var(--line); border-left:3px solid var(--ink);
+    border-radius:10px; padding:0 14px; background:var(--tag);
   }
   .problem-card + .problem-card{ margin-top:6px; }
   .problem-title{ font-family:'IBM Plex Sans', sans-serif; font-weight:600; font-size:.9rem; color:var(--ink); }
@@ -509,7 +511,7 @@
     overflow:hidden; flex-shrink:0;
     background:var(--card);
     border:1px solid var(--line);
-    box-shadow:0 20px 40px -28px rgba(56,53,46,0.3);
+    box-shadow:0 20px 40px -28px rgba(29,33,31,0.3);
   }
   .about-photo img{ width:100%; height:100%; object-fit:cover; object-position:center 15%; }
 
@@ -556,7 +558,7 @@
   .skill-grid{ display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap:32px 24px; }
   .skill-title{
     font-size:12.5px; letter-spacing:.1em; text-transform:uppercase;
-    color:var(--dusk-ink); font-weight:500;
+    color:var(--ink); font-weight:500;
     padding-bottom:10px; margin-bottom:12px; border-bottom:1px solid var(--line);
   }
   .skill-group .card-tags span{ font-size:12px; padding:5px 11px; }
