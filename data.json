@@ -42,7 +42,9 @@
     {
       "title": "Complaint Manager",
       "category": "business",
-      "problem": "Customer complaints were passing their deadlines, and nobody could easily see which team was causing the delay.",
+      "built": "Work project at Rokomari.com",
+      "year": 2026,
+      "problem": "Customer complaints were passing their deadlines, and it was hard to see which team was causing the delay.",
       "solution": "A dashboard that measures each team's overdue hours, resolution time and first response time, and shows which customers need attention first.",
       "tags": [
         "Python",
@@ -57,7 +59,9 @@
     {
       "title": "Hourly Orders & Sales Dashboard",
       "category": "business",
-      "problem": "Teams need to know during the day whether orders are on track, and why sales went up or down.",
+      "built": "Work project at Rokomari.com",
+      "year": 2026,
+      "problem": "Teams needed to know during the day whether orders were on track, and why sales went up or down.",
       "solution": "A dashboard that compares today's hourly orders with a forecast, yesterday and the 7-day median, and breaks sales down by category, discount, promo code and customer type.",
       "tags": [
         "Python",
@@ -73,8 +77,10 @@
     {
       "title": "420 Extended: SQL Workbench & AI Assistant",
       "category": "business",
+      "built": "Work project at Rokomari.com",
+      "year": 2026,
       "problem": "We were getting many report requests, and writing SQL for each one took a lot of time, especially when the workload was high.",
-      "solution": "An automated workflow: Google Form → Telegram → 420 Extended → SQL. AI finds the closest verified query and updates details such as dates and IDs. If none fits, it writes a new query and marks it as not verified.",
+      "solution": "An automated workflow: Google Form → Telegram → 420 Extended → SQL. AI finds the closest match among 400+ verified queries and updates details such as dates and IDs. If none fits, it writes a new query and marks it as not verified.",
       "tags": [
         "Python",
         "FastAPI",
@@ -91,7 +97,7 @@
       "category": "pipelines",
       "built": "Python, MySQL & Gemini API",
       "year": 2026,
-      "description": "Bangladesh Police publishes crime statistics only as monthly PDF reports. I built a Python pipeline that finds new reports, extracts their tables with the Gemini API and loads them into MySQL. The result is a clean dataset of 1,500+ monthly records by police unit, from 2019 onward.",
+      "description": "Bangladesh Police publishes its crime statistics as monthly PDF reports, which are hard to analyse. I built a Python pipeline that finds new reports, extracts their tables with the Gemini API and loads them into MySQL. The result is a clean dataset of 1,500+ monthly records by police unit, from 2019 onward.",
       "tags": ["Python", "MySQL", "ETL", "Selenium", "PDF Extraction", "Gemini API"],
       "icon": "database",
       "color": "dusk",
@@ -202,7 +208,7 @@
       "category": "ml",
       "built": "Built in Python",
       "year": 2025,
-      "description": "Practice notebooks covering the steps before and after modelling: exploring 2,512 bank transactions for unusual login patterns, preparing features from public datasets, and tuning a decision tree on the Iris dataset, served through a small Flask app.",
+      "description": "Practice projects in data exploration, feature preparation and modelling: exploring 2,512 bank transactions for unusual login patterns, preparing features from public datasets, and tuning a decision tree on the Iris dataset, served through a small Flask app.",
       "tags": ["Python", "Pandas", "scikit-learn", "EDA", "Flask"],
       "icon": "brain-circuit",
       "color": "sage",
@@ -250,9 +256,9 @@
           {
             "title": "Finding a product without knowing its name",
             "problem": "Text search only works when shoppers know what to type. Someone with just a photo of a book or product had no easy way to find it in the catalogue.",
-            "solution": "Built an image search service that compares a photo with the product catalogue. One AI model recognises the type of item, a second finds the exact product, and OCR reads any text in the photo. New products are added to the search automatically, and it runs on a standard CPU with no paid API.",
+            "solution": "Built an image search service that compares a photo with the product catalogue. One AI model recognizes the type of item, a second finds the exact product, and OCR reads any text in the photo. New products are added to the search automatically, and it runs on a standard CPU with no paid API.",
             "dashboard": "Search Log: every image search and the time each step takes, used to find slow steps",
-            "impact": "Adding the second model cut wrong top matches from 5.3% to 1.0% in testing."
+            "impact": "In a test with 200 products and five styles of phone photo, the right product ranked first 84.9% of the time, up from 69.1% before the second model and larger images were added. The catalogue has more than 500,000 products."
           }
         ],
         "tags": [
@@ -273,7 +279,7 @@
     "photo": "images/profile.png",
     "photoAlt": "Portrait of Mahabubur Rahman",
     "paragraphs": [
-      "I'm a data analyst at Rokomari.com in Dhaka, working across <strong>SQL</strong>, <strong>dashboards and reporting</strong>, and <strong>Python automation</strong>. My work starts with a business question, such as why complaints run late or why orders get stuck, and ends with something a team can use every day.",
+      "I'm a data analyst at Rokomari.com in Dhaka, working across <strong>SQL</strong>, <strong>dashboards and reporting</strong>, and <strong>Python automation</strong>. My work starts with a business question, such as why complaints run late or why orders get stuck, and ends with something a team can use every day. I also built an image search service for a catalogue of 500,000+ products, raising correct first results from 69.1% to 84.9% in testing.",
       "Outside work, I build public data projects about Bangladesh. I turned years of police PDF reports into a clean dataset and live dashboard, and created a searchable catalogue of 330+ public datasets.",
       "I hold a <strong>BSc in Physics</strong> from SUST and am completing an <strong>MSc in Data Science and Analytics</strong> at East West University.",
       "What I bring to a team: I check the data before I trust it, automate the repetitive parts, and explain the numbers clearly to people who don't write SQL. I'm <strong>open to Data Analyst and Data Engineer roles</strong>."
