@@ -1,0 +1,30 @@
+# Claude Code (local settings and notes)
+.claude/
+CLAUDE.local.md
+graphify-out/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Logs, temporary and backup files
+*.log
+*.tmp
+*.bak
+~$*
+
+# Dependencies and build output (if added later)
+node_modules/
+dist/

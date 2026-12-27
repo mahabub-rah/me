@@ -1,0 +1,291 @@
+{
+  "site": {
+    "title": "Mahabub Rahman — Data Analyst",
+    "description": "Mahabub Rahman is a data analyst in Dhaka, Bangladesh, working with SQL, Python and Power BI to build dashboards, reports and data pipelines.",
+    "ogTitle": "Mahabub Rahman — Data Analyst",
+    "ogDescription": "SQL analysis, Power BI dashboards and Python data pipelines."
+  },
+
+  "name": "Mahabub Rahman",
+  "shortName": "Mahabub",
+  "logo": "Mahabub.",
+
+  "hero": {
+    "greeting": "hey, meet",
+    "role": "I'm a data analyst who turns <span class=\"hl\">messy business data</span> into clear answers, using SQL, dashboards and Python pipelines.",
+    "primaryButton": { "label": "See my work", "href": "#projects" },
+    "secondaryButton": { "label": "Get in touch", "href": "#contact" },
+    "stack": ["SQL", "Python", "Power BI", "MySQL", "Pandas", "GA4"],
+    "graphicLabels": ["raw data", "pipeline", "signal"],
+    "statusLines": [
+      "tracing signal — optimizing production queries",
+      "reading an EXPLAIN plan line by line",
+      "classifying CAN bus traffic across datasets",
+      "shipping the daily brand mention report"
+    ]
+  },
+
+  "projectsHeading": "Selected Work",
+
+  "categories": [
+    { "id": "pipelines", "label": "Data Pipelines" },
+    { "id": "ml", "label": "Machine Learning" },
+    { "id": "automation", "label": "Automation" },
+    { "id": "research", "label": "Research" },
+    { "id": "analytics", "label": "Analytics" },
+    { "id": "platforms", "label": "Platforms" }
+  ],
+
+  "_projectsHelp": "link = optional URL (leave \"\" for none). category = one of the ids above. image = optional screenshot path, e.g. images/projects/bd-datahub.png (shown instead of the icon). icon = bars | network | document | database | gauge | cloud-rain | brain-circuit | smartphone | badge-check | chart-no-axes-combined | file-spreadsheet. color = sage | dusk.",
+  "projects": [
+    {
+      "title": "Bangladesh Crime Data",
+      "category": "pipelines",
+      "built": "Python, MySQL & Gemini API",
+      "year": 2026,
+      "description": "Bangladesh Police publishes crime statistics only as monthly PDF reports. I built a Python pipeline that finds new reports, extracts their tables with the Gemini API and loads them into MySQL. The result is a clean dataset of 1,500+ monthly records by police unit, from 2019 onward.",
+      "tags": ["Python", "MySQL", "ETL", "Selenium", "PDF Extraction", "Gemini API"],
+      "icon": "database",
+      "color": "dusk",
+      "link": "https://github.com/mahabub-rah/Bangladesh-Crime-Data"
+    },
+    {
+      "title": "Bangladesh Crime Statistics Dashboard",
+      "category": "analytics",
+      "built": "Interactive web dashboard",
+      "year": 2026,
+      "description": "A public dashboard on top of the crime dataset. Users can filter by date, crime category and police unit, compare divisions on a map, follow trends over time and download the filtered data as CSV.",
+      "tags": ["Dashboard", "Data Visualization", "Chart.js", "Leaflet Maps", "KPI Cards"],
+      "icon": "gauge",
+      "color": "sage",
+      "link": "https://mahabub-rah.github.io/Bangladesh-Crime-Data/"
+    },
+    {
+      "title": "BD DataHub",
+      "category": "platforms",
+      "built": "FastAPI & SQLite",
+      "year": 2026,
+      "description": "Public data about Bangladesh is scattered across many ministry and agency websites. BD DataHub is a searchable catalogue of 330+ datasets from 96 publishers and 4,400+ research papers, with each dataset linked to its original source.",
+      "tags": ["Python", "FastAPI", "SQLite", "Full-Text Search", "Metadata", "Open Data"],
+      "icon": "database",
+      "color": "sage",
+      "link": "https://bd-datahub.onrender.com/"
+    },
+    {
+      "title": "Confusion",
+      "category": "platforms",
+      "built": "Web Platform & Python Automation",
+      "year": 2026,
+      "description": "Helps people in Bangladesh decide whether to stay or go abroad. Users pick a path (government job, corporate job, PhD or Master's) and get matching openings on WhatsApp. A daily Python pipeline collects listings from job boards and scholarship sites, removes closed or ineligible ones and matches the rest to each person's choices.",
+      "tags": ["Python", "Web Scraping", "Data Matching", "WhatsApp Automation", "Vercel", "Redis"],
+      "icon": "network",
+      "color": "dusk",
+      "link": "https://confusion-iota.vercel.app"
+    },
+    {
+      "title": "Sales Analytics Dashboard",
+      "category": "analytics",
+      "built": "Built in Power BI",
+      "year": 2026,
+      "description": "An interactive Power BI dashboard showing which products, categories, regions and cities bring in the most profit, and how buying patterns differ by customer gender. KPI cards track total profit, quantity sold and purchase cost.",
+      "tags": ["Power BI", "DAX", "Data Modeling", "KPI Tracking", "Sales Analysis"],
+      "icon": "chart-no-axes-combined",
+      "color": "sage",
+      "link": "https://github.com/mahabub-rah/Fundamental-Power-Bi-Projects"
+    },
+    {
+      "title": "Netflix Content Analysis in SQL",
+      "category": "analytics",
+      "built": "Built with MySQL",
+      "year": 2026,
+      "description": "Answered 25 questions about a public dataset of 8,800 Netflix titles, including which countries and genres lead the catalogue, how releases changed over time and how long titles take to reach the platform. Uses aggregations, CTEs and window functions.",
+      "tags": ["SQL", "MySQL", "CTEs", "Window Functions", "Business Questions"],
+      "icon": "database",
+      "color": "dusk",
+      "link": "https://github.com/mahabub-rah/Fundamental-SQL-Project"
+    },
+    {
+      "title": "Daraz Product Trust Meter",
+      "category": "analytics",
+      "built": "Python & FastAPI",
+      "year": 2026,
+      "description": "Star ratings alone don't tell a shopper whether a listing can be trusted. This tool takes a Daraz product link, collects its reviews, and combines review sentiment, rating and review volume into a trust score from 0 to 100.",
+      "tags": ["Python", "FastAPI", "Web Scraping", "Sentiment Analysis", "E-commerce"],
+      "icon": "badge-check",
+      "color": "sage",
+      "link": "https://github.com/mahabub-rah/Daraz-Product-Trust-Meter"
+    },
+    {
+      "title": "Samsung Phone Advisor",
+      "category": "automation",
+      "built": "Python, PostgreSQL & FastAPI",
+      "year": 2025,
+      "description": "A prototype assistant that answers plain-language questions about Samsung phones. It scrapes specifications into PostgreSQL, retrieves the relevant phones for each question, then writes a review or comparison from that data.",
+      "tags": ["Python", "PostgreSQL", "FastAPI", "RAG", "Web Scraping"],
+      "icon": "smartphone",
+      "color": "dusk",
+      "link": "https://github.com/mahabub-rah/Samsung-Phone-Advisor"
+    },
+    {
+      "title": "Crime, Policing & Regional Economic Conditions in Bangladesh",
+      "category": "research",
+      "built": "Python & Econometric Analysis",
+      "year": 2025,
+      "description": "A research project on how crime differs between metropolitan and range police units in Bangladesh, and how it changed around major disruptions. Uses monthly panel data, difference-in-differences, statistical tests and time-series forecasting.",
+      "tags": ["Panel Data", "Difference-in-Differences", "Statistical Testing", "Forecasting"],
+      "icon": "chart-no-axes-combined",
+      "color": "dusk",
+      "links": [
+        {"label": "View the dataset", "href": "https://github.com/mahabub-rah/Bangladesh-Crime-Data"}
+      ]
+    },
+    {
+      "title": "Rainfall Prediction in Australia",
+      "category": "ml",
+      "built": "Built in Python",
+      "year": 2024,
+      "description": "A classification model that predicts whether it will rain the next day, trained on historical Australian weather data. Covers data cleaning, feature engineering, a Random Forest model and evaluation.",
+      "tags": ["Python", "Random Forest", "Classification", "Feature Engineering"],
+      "icon": "cloud-rain",
+      "color": "sage"
+    },
+    {
+      "title": "Machine Learning & EDA Practice",
+      "category": "ml",
+      "built": "Built in Python",
+      "year": 2025,
+      "description": "Practice notebooks covering the steps before and after modelling: exploring 2,512 bank transactions for unusual login patterns, preparing features from public datasets, and tuning a decision tree on the Iris dataset, served through a small Flask app.",
+      "tags": ["Python", "Pandas", "scikit-learn", "EDA", "Flask"],
+      "icon": "brain-circuit",
+      "color": "sage",
+      "link": "https://github.com/mahabub-rah/Fundamental-ML-Project",
+      "links": [
+        {"label": "Iris Classifier", "href": "https://github.com/mahabub-rah/Iris-dataset"},
+        {"label": "EDA & Feature Engineering", "href": "https://github.com/mahabub-rah/EDA-and-Feature-Engineering-"}
+      ]
+    }
+  ],
+
+  "_experienceHelp": "Newest job first. start/end are free text (e.g. \"Jan 2024\", \"Present\"). companyLink, location, summary, points, problems and tags are optional. problems = the business problems you solved at that company: each has title, problem (what was wrong / what it cost the business), solution (what you built or changed), dashboard (optional: which dashboard solves it) and impact (the measurable result). problemsHeading overrides the default tab name \"Business Solution\". Delete the whole experience block to hide the section.",
+  "experience": {
+    "heading": "Experience",
+    "items": [
+      {
+        "role": "Data Analyst",
+        "company": "Rokomari.com",
+        "companyLink": "https://www.rokomari.com",
+        "location": "Dhaka, Bangladesh",
+        "start": "Jun 2026",
+        "end": "Present",
+        "summary": "I work with teams at an e-commerce company to turn everyday operational problems into SQL analysis, dashboards and automated reports they can act on.",
+        "points": [
+          "Write and optimize SQL queries that extract and prepare data for analysis and reporting.",
+          "Analyse customer behaviour and conversion using Google Analytics 4, Google Tag Manager and Hotjar.",
+          "Build dashboards, including views for complaint handling and halted orders, and automate reports with Google Apps Script.",
+          "Built an image search service, where adding a second vision model cut wrong top matches from 5.3% to 1.0% in testing."
+        ],
+        "problemsHeading": "Business Solution",
+        "problems": [
+          {
+            "title": "Late customer complaint resolution",
+            "problem": "Complaints were passing their deadlines, and it was hard to see which team was causing the delay.",
+            "solution": "Measured each team's overdue hours, resolution time and first response time, and ranked open complaints by how long they had waited.",
+            "dashboard": "Complaint Manager: team performance, overdue issues and AI-written Bangla summaries",
+            "impact": "Managers can see where delays come from and which customers need attention first."
+          },
+          {
+            "title": "Orders stuck on hold",
+            "problem": "Orders were halted for many different reasons, with no simple way to see which reasons were increasing.",
+            "solution": "Grouped halted orders by reason, with daily and hourly counts for any date range.",
+            "dashboard": "Order Halt Reasons: counts and trends by reason",
+            "impact": "Operations can see the most common causes and spot a rising one early."
+          },
+          {
+            "title": "Finding a product without knowing its name",
+            "problem": "Text search does not help a shopper who only has a photo of the product.",
+            "solution": "Built an image search service with CLIP, DINOv2, OCR and FAISS. It runs on a standard CPU and needs no paid API.",
+            "dashboard": "Search Log: image searches and the time each step takes",
+            "impact": "Adding DINOv2 cut wrong top matches from 5.3% to 1.0% in testing."
+          }
+        ],
+        "tags": [
+          "SQL",
+          "MySQL",
+          "Python",
+          "FastAPI",
+          "Pandas",
+          "GA4",
+          "Dashboards"
+        ]
+      }
+    ]
+  },
+
+  "about": {
+    "heading": "About Me",
+    "photo": "images/profile.png",
+    "photoAlt": "Portrait of Mahabub",
+    "paragraphs": [
+      "I'm a data analyst at Rokomari.com in Dhaka, working across <strong>SQL</strong>, <strong>dashboards and reporting</strong>, and <strong>Python automation</strong>. My work starts with a business question, such as why complaints run late or why orders get stuck, and ends with something a team can use every day.",
+      "Outside work, I build public data projects about Bangladesh. I turned years of police PDF reports into a clean dataset and live dashboard, and created a searchable catalogue of 330+ public datasets.",
+      "What I bring to a team: I check the data before I trust it, automate the repetitive parts, and explain the numbers clearly to people who don't write SQL. I'm <strong>open to Data Analyst and Data Engineer roles</strong>."
+    ]
+  },
+
+  "contact": {
+    "heading": "Work With Me",
+    "links": [
+      { "label": "Email · mahabub.rah12@gmail.com", "href": "mailto:mahabub.rah12@gmail.com" },
+      { "label": "LinkedIn", "href": "https://www.linkedin.com/in/mahabubur-rah/" },
+      { "label": "GitHub", "href": "https://github.com/mahabub-rah" }
+    ]
+  },
+
+  "_certificationsHelp": "type = certification | achievement. issuer, date, description, link and linkLabel are optional. Delete the whole certifications block to hide the section.",
+  "certifications": {
+    "heading": "Certifications",
+    "items": [
+      {
+        "type": "certification",
+        "title": "SQL Associate Certification",
+        "issuer": "DataCamp",
+        "date": "2025",
+        "link": ""
+      },
+      {
+        "type": "certification",
+        "title": "Ask Questions to Make Data-Driven Decisions",
+        "issuer": "Google",
+        "date": "2024",
+        "link": ""
+      },
+      {
+        "type": "certification",
+        "title": "Introduction with Python",
+        "issuer": "Edge",
+        "date": "2024",
+        "link": ""
+      },
+      {
+        "type": "certification",
+        "title": "SQL (Advanced)",
+        "issuer": "HackerRank",
+        "link": ""
+      }
+    ]
+  },
+
+  "_skillsHelp": "Each group is a titled row of skill tags. Delete the whole skills block to hide the section.",
+  "skills": {
+    "heading": "Skills",
+    "groups": [
+      {"title": "Languages", "items": ["SQL", "Python"]},
+      {"title": "Analytics & BI", "items": ["Power BI", "DAX", "Excel", "Google Analytics 4", "Google Tag Manager", "Hotjar", "KPI Tracking"]},
+      {"title": "Data & Databases", "items": ["MySQL", "PostgreSQL", "Query Optimization", "CTEs & Window Functions", "Pandas", "ETL", "Web Scraping"]},
+      {"title": "Statistics & Machine Learning", "items": ["Statistical Testing", "Panel Data", "Forecasting", "scikit-learn", "Random Forest", "Feature Engineering", "Image Search"]},
+      {"title": "Backend & Tools", "items": ["FastAPI", "Google Apps Script", "Selenium", "Git & GitHub"]}
+    ]
+  },
+
+  "footer": "© 2026 Mahabub Rahman · All rights reserved"
+}
