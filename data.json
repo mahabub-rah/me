@@ -40,6 +40,19 @@
   "_projectsHelp": "problem + solution = use both instead of description to show a Problem / Solution card. link = optional URL (leave \"\" for none). category = one of the ids above. image = optional screenshot path, e.g. images/projects/bd-datahub.png (shown instead of the icon). icon = bars | network | document | database | gauge | cloud-rain | brain-circuit | smartphone | badge-check | chart-no-axes-combined | file-spreadsheet. color = sage | dusk.",
   "projects": [
     {
+      "title": "Confusion",
+      "category": "platforms",
+      "built": "Web Platform & Python Automation",
+      "year": 2026,
+      "description": "Helps people in Bangladesh decide whether to stay or go abroad. Users pick a path (government job, corporate job, PhD or Master's) and get matching openings on WhatsApp. A daily Python pipeline collects listings from job boards and scholarship sites, removes closed or ineligible ones and matches the rest to each person's choices.",
+      "tags": ["Python", "Web Scraping", "Data Matching", "WhatsApp Automation", "Vercel", "Redis"],
+      "image": "images/projects/confusion.webp",
+      "imageAlt": "Confusion home page: Stay, or go?",
+      "icon": "network",
+      "color": "dusk",
+      "link": "https://confusion-iota.vercel.app"
+    },
+    {
       "title": "Complaint Manager",
       "category": "business",
       "built": "Work project at Rokomari.com",
@@ -136,19 +149,6 @@
       "icon": "database",
       "color": "sage",
       "link": "https://bd-datahub.onrender.com/"
-    },
-    {
-      "title": "Confusion",
-      "category": "platforms",
-      "built": "Web Platform & Python Automation",
-      "year": 2026,
-      "description": "Helps people in Bangladesh decide whether to stay or go abroad. Users pick a path (government job, corporate job, PhD or Master's) and get matching openings on WhatsApp. A daily Python pipeline collects listings from job boards and scholarship sites, removes closed or ineligible ones and matches the rest to each person's choices.",
-      "tags": ["Python", "Web Scraping", "Data Matching", "WhatsApp Automation", "Vercel", "Redis"],
-      "image": "images/projects/confusion.webp",
-      "imageAlt": "Confusion home page: Stay, or go?",
-      "icon": "network",
-      "color": "dusk",
-      "link": "https://confusion-iota.vercel.app"
     },
     {
       "title": "Sales Analytics Dashboard",
